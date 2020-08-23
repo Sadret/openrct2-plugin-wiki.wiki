@@ -1,1 +1,2 @@
 Welcome to the unofficial OpenRCT2 Plugin wiki!
+[[Link to Home|Home]]
