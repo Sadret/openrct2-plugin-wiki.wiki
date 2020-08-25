@@ -33,6 +33,8 @@ This tick counter is used to synchronize clients with a server. It is not linked
 
 The two properties `monthsElapsed` and `monthProgress` together represent the current date of the scenario. They are the only properties that can be read **and** changed, while all other properties are read-only.
 
+**Caution**: Currently, when a scenario is loaded and the plugin is initialised, the date will be some scenario-specific, non-zero date. Before the first game tick happens, the date will reset to 1st of March, year 1. So, even the first interval.tick hook will have the correct date.
+
 ## Examples
 
 Log the current in-game date to the console:
