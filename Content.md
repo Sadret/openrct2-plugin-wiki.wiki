@@ -5,6 +5,9 @@
 	- local and remote, changing gamestate
 	- Coordinate Systems, MapRange
 	- general access: global objects
+	- tips
+		- general
+		- javascript: dont use function(){f();}
 - Getting Started
 	- Minimal Example (registerPlugin, PluginMetadata)
 - API: Cheats
