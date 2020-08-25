@@ -8,4 +8,4 @@ Every month takes `2^14 = 16384` ticks to complete, no matter if it has 28 or 31
 
 ![f4]
 
-[f4]: https://latex.codecogs.com/gif.download?%5Cfrac%7B2%5E%7B14%7D%5C%3A%5Ctext%7Bticks%7D%7D%7B%5Ctext%7Bmonth%7D%7D%5Ctimes%5Cfrac%7B0.025%5C%3A%5Ctext%7Bseconds%7D%7D%7B%5Ctext%7Btick%7D%7D%3D%5Cfrac%7B54%5C%3A%5Ctext%7Bminutes%7D%5C%3A36.8%5C%3A%5Ctext%7Bseconds%7D%7D%7B%5Ctext%7Bmonth%7D%7D
+[f4]: https://chart.apis.google.com/chart?cht=tx&chl=\frac{2^{14}\:\text{ticks}}{\text{month}}\times\frac{0.025\:\text{seconds}}{\text{tick}}=\frac{54\:\text{minutes}\:36.8\:\text{seconds}}{\text{month}}
