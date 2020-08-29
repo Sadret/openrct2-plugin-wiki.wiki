@@ -37,7 +37,9 @@ The two properties `monthsElapsed` and `monthProgress` together represent the cu
 
 ## Examples
 
-Log the current in-game date to the console:
+<details>
+<summary>Log the current in-game date to the console:</summary>
+
  ```javascript
  var out = "Today is the ";
  out += date.day;
@@ -85,8 +87,10 @@ Log the current in-game date to the console:
  out += ", year " + date.year;
  console.log(out);
  ```
+</details>
 
- Set the current date to 4th of July, year 3:
+<details>
+<summary>Set the current date to 4th of July, year 3:</summary>
 
  ```javascript
  date.monthsElapsed =
@@ -98,3 +102,4 @@ Log the current in-game date to the console:
      31 *       // 31 days in July
      (1 << 16); // progress ranges from 0 to 2^16=65536
  ```
+</details>
