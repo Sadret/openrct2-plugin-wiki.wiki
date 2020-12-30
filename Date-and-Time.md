@@ -22,7 +22,7 @@ Interestingly, a week in OpenRCT2 always lasts exactly a quarter of a month (and
 
 The GameDate API is accessible via the global `date` object. It has the following properties:
 
-- `date.ticksElapsed` is the total number of ticks that have elapsed since the beginning of the scenario. It starts at 0 and increases during gameplay (40 ticks per second, as explained above). It is persistent after saving and loading the game, i.e. after loading a saved game it will continue counting from where it stopped when it was saved.\
+- `ticksElapsed` is the total number of ticks that have elapsed since the beginning of the scenario. It starts at 0 and increases during gameplay (40 ticks per second, as explained above). It is persistent after saving and loading the game, i.e. after loading a saved game it will continue counting from where it stopped when it was saved.\
 This tick counter is used to synchronize clients with a server. It is not linked to the in-game date. So, naturally, this counter is read-only and should never reset.
 - `monthsElapsed` represents the total number of months that have elapsed. This equates to 0 at the beginning of the scenario, 1 in April Year 1, 8 in March Year 2, and so on. (This is different from what is stated in the API docs!)
 - `yearsElapsed` is the total number of years that have elapsed. This always equates to `(monthsElapsed / 8)`.
