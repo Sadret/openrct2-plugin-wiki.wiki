@@ -4,7 +4,7 @@ In OpenRCT2, the game logic is updated exactly 40 times per second, or every 25 
 
 > Note that this is completely unrelated to the framerate: If the client manages to render more than 40 frames per second, it will use the extra frames to interpolate sprite movement for a smoother look.
 
-Every month takes 2^14 = 16384 ticks to complete, no matter if it has 30 or 31 days. This equates to 54 minutes 36.8 seconds real-time per in-game month:
+Every month takes 2^14 = 16384 ticks to complete, no matter if it has 30 or 31 days. This equates to 6 minutes 49.6 seconds real-time per in-game month:
 
 ![f_time_per_month]
 
